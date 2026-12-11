@@ -45,7 +45,17 @@ of the dev window (`tools/halfsweep.ts`) instead of the full window alone.
 
 ## Dev-window numbers (kit `grade-local --driver process`)
 
-(TODO: fill in after the final grade-local run.)
+net PnL **+1.109 SOL** (return 11.1%), 320 fills over 160 coins, 160 round
+trips, 26.3% wins, max drawdown 5.0%, guardrails met. Without the 3 best
+coins: +0.11 SOL (still positive); at 2x fees: +0.388 SOL. Both time-halves
+positive (+0.19 / +0.98 SOL). L1 regrade reproduced byte for byte. Only
+flags: `chain_warnings`, `fee_fallback` (grade metadata, not a submit block).
+
+Chosen settings (flat region, not a spike): stake 0.30 SOL (0.25–0.50 all
+score 1.15–1.20; the 1% reserve cap binds above 0.30), minRise 0.02,
+maxAge 900 slots, take-profit 1.5, stop-loss −8%, trail 0.20 below peak,
+max hold 450 slots. The ladder was tested and rejected (banking half at
++60% cut dev PnL from +0.735 to +0.373 at 0.12 SOL stake).
 
 ## Caveat
 
